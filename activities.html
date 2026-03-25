@@ -1,0 +1,60 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>班级风采 - 八年（3）班</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="static/logo.webp" type="image/webp">
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <h1 class="logo"><img src="static/logo.webp" alt="Logo" class="header-logo"> 八年（3）班</h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="about.html">班级简介</a></li>
+                    <li><a href="activities.html">班级风采</a></li>
+                    <li><a href="honors.html">荣誉榜</a></li>
+                </ul>
+                <div class="burger">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                    <div class="line3"></div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-content">
+        <section id="activities" class="activities bg-light">
+            <div class="container">
+                <h2 class="section-title">班级风采与活动</h2>
+                <div class="card-grid" id="activities-list">
+                    <!-- 活动数据将由 JavaScript 动态加载 -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="activity-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <img id="modal-image" src="" alt="">
+            <h2 id="modal-title"></h2>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 八年（3）班 全体同学. All rights reserved.</p>
+            <p>设计与维护：班级宣传委员</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

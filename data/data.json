@@ -1,0 +1,39 @@
+{
+  "activities": [
+    {
+      "title": "少年当有凌云志   班级文化绽芳华|第十四届校园文化节之八年级班集体合唱活动",
+      "description": "八年3班带来《萱草花》改编的《我记得》，唱给同窗挚友，唱给恩师良师。愿歌声穿越时光，重温青春闪耀时刻，将美好回忆与班级信念，深深镌刻在心底。",
+      "image": "/static/eighth_grade_choir.webp",
+      "alt": "秋季运动会"
+    },
+    {
+      "title": "植物园春游拓展",
+      "description": "繁花似锦的四月，全班前往植物园开展了别开生面的素质拓展活动，增进了同学间的友谊。",
+      "image": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80",
+      "alt": "春游与拓展"
+    },
+    {
+      "title": "校园科技文化节",
+      "description": "我班科技小组在“绿色中国”创新发明比赛中，凭借出色的环保装置荣获特等奖。",
+      "image": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+      "alt": "科技文化节"
+    }
+  ],
+  "honors": [
+    {
+      "icon": "🏆",
+      "title": "2023-2024学年 校级先进班集体",
+      "description": "表彰我班在学风建设、纪律卫生等方面的杰出表现。"
+    },
+    {
+      "icon": "🥇",
+      "title": "“五四”青年节合唱比赛 一等奖",
+      "description": "凭借一首《彩虹》，打动了全校师生，揽获桂冠。"
+    },
+    {
+      "icon": "🏅",
+      "title": "市级优秀团支部",
+      "description": "团支部积极开展志愿服务活动，荣获市级表彰。"
+    }
+  ]
+}
